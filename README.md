@@ -54,7 +54,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 ### Latest
 
 <!-- AUTO:START -->
-**2026-11-23** · Overhear · fix: findings from the final security review (slot top-up after a cancel, hones...
+**2026-12-08** · Overhear · Site redesign: evidence-first home, report with a scope line and an aside, How...
 <!-- AUTO:END -->
 
 ### Experience
