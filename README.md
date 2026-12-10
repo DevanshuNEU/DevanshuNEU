@@ -54,7 +54,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 ### Latest
 
 <!-- AUTO:START -->
-**2026-12-08** · Overhear · docs(readme): a 20-second walkthrough GIF of a failed call in place of the old...
+**2026-12-10** · Overhear · Schedule mutation suite and 17 schedule eval cases (OVE-115) (#136)
 <!-- AUTO:END -->
 
 ### Experience
