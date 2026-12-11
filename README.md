@@ -54,7 +54,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 ### Latest
 
 <!-- AUTO:START -->
-**2026-12-10** · Overhear · Schedule mutation suite and 17 schedule eval cases (OVE-115) (#136)
+**2026-12-11** · Overhear · Home page says who it is for; footer and privacy page (#142)
 <!-- AUTO:END -->
 
 ### Experience
