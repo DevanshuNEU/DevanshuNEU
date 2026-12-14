@@ -54,7 +54,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 ### Latest
 
 <!-- AUTO:START -->
-**2026-12-12** · Overhear · Demo phone on file: confirm the last four on the call, show the phone on the ca...
+**2026-12-14** · Overhear · Local mode: recheck the Open Dental schedule when a call-back row is marked Reb...
 <!-- AUTO:END -->
 
 ### Experience
