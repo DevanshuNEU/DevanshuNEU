@@ -54,7 +54,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 ### Latest
 
 <!-- AUTO:START -->
-**2026-12-14** · Overhear · Local mode: recheck the Open Dental schedule when a call-back row is marked Reb...
+**2026-12-15** · Overhear · UX walkthrough fixes: honest nav and empty states, call-back list, clean Passed...
 <!-- AUTO:END -->
 
 ### Experience
