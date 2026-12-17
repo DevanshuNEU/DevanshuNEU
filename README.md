@@ -54,7 +54,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 ### Latest
 
 <!-- AUTO:START -->
-**2026-12-16** · Overhear · Plain sentence for a tool's error code on the sample card (#174)
+**2026-12-16** · Overhear · README and docs: tell Overhear's story, and catch up with local Open Dental (#1...
 <!-- AUTO:END -->
 
 ### Experience
