@@ -54,7 +54,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 ### Latest
 
 <!-- AUTO:START -->
-**2026-12-18** · Overhear · Labeling guide v1.1: clarifications before the label lock (#177)
+**2026-12-18** · Overhear · tau2 labels: agreement and kappa, and the case writer behind the label lock (#1...
 <!-- AUTO:END -->
 
 ### Experience
