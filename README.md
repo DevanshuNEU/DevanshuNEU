@@ -54,7 +54,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 ### Latest
 
 <!-- AUTO:START -->
-**2026-12-18** · Overhear · tau2 labels: agreement and kappa, and the case writer behind the label lock (#1...
+**2026-12-22** · Portfolio OS · Arcade: security fixes (the ones #45 meant to bring to main) (#48)
 <!-- AUTO:END -->
 
 ### Experience
