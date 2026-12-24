@@ -54,7 +54,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 ### Latest
 
 <!-- AUTO:START -->
-**2026-12-22** · Portfolio OS · Arcade: security fixes (the ones #45 meant to bring to main) (#48)
+**2026-12-24** · Portfolio OS · Phones and tablets: open on content, fast first load, 44px targets (#55)
 <!-- AUTO:END -->
 
 ### Experience
