@@ -10,7 +10,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 ### Selected work
 
 <p>
-<a href="https://github.com/OpenCodeIntel/opencodeintel"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/card-opencodeintel-dark.svg"><img alt="OpenCodeIntel: Code search for AI coding agents. A web app, a REST API and a 12-tool MCP server. Pipeline: repo to tree-sitter to BM25 + vectors to RRF + rerank to MCP. 94% Hit@1, research eval; 242ms p50 cached, public playground." src="./.github/assets/card-opencodeintel-light.svg" width="49%"></picture></a>
+<a href="https://github.com/OpenCodeIntel/opencodeintel"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/card-opencodeintel-dark.svg"><img alt="OpenCodeIntel: Code search for AI coding agents. A web app, a REST API and a 12-tool MCP server. Pipeline: repo to tree-sitter to BM25 + vectors to RRF + rerank to MCP. 94% average Hit@1, research eval; 242ms p50 cached, public playground." src="./.github/assets/card-opencodeintel-light.svg" width="49%"></picture></a>
 <a href="https://github.com/DevanshuNEU/overhear"><picture><source media="(prefers-color-scheme: dark)" srcset="./.github/assets/card-overhear-dark.svg"><img alt="Overhear: A QA analyst for voice agents. Code checks the call log, a judge checks what it said. Pipeline: call to Retell agent to tool log to code + judge to score. 23/23 planted failures caught; 0.89 macro-F1, 39-call set." src="./.github/assets/card-overhear-light.svg" width="49%"></picture></a>
 </p>
 
@@ -37,7 +37,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 
 <img src="./.github/assets/oci-demo.gif" alt="Demo: searching the Flask codebase on opencodeintel.com for 'handle an http exception with a registered error handler'. The top result is handle_http_exception at a 70 percent match, followed by errorhandler and handle_exception." width="100%">
 
-- **94% Hit@1** across 14 open-source codebases on a 665-query research eval, with the reranker's +8.4 points isolated by a 98-run ablation.
+- **94% average Hit@1** across 14 open-source codebases on my 665-query research eval. In a separate ablation, adding a reranker raised average Hit@1 from 83.7% to 92.1%.
 - **p50 641ms** for a cold search on the public playground (vector search with keyword and code-graph boosts) and **242ms** for cached repeats, measured on production.
 - **12 MCP tools** over stdio for local agents and streamable HTTP for hosted Claude.ai connectors.
 - One result that went against me: rerankers trained on web text made code search worse. It stays in the research log.
