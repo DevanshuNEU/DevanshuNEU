@@ -54,7 +54,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 ### Latest
 
 <!-- AUTO:START -->
-**2026-12-25** · Portfolio OS · Arcade: one night in Boston, four games (#57)
+**2026-12-25** · OpenCodeIntel · Stop saying the research repo has raw results
 <!-- AUTO:END -->
 
 ### Experience
