@@ -5,7 +5,7 @@
 
 I'm a software engineer and AI engineer in Boston. I ship AI systems to production end to end: MCP servers, RAG with retrieval evals, LLM-as-a-judge eval harnesses and voice agents, plus the full-stack, infra and design work around them. MS in Software Engineering Systems, Northeastern University (2026). Open to Software Engineer, AI Engineer and Forward Deployed Engineer roles anywhere in the US.
 
-<p><samp><a href="https://www.devanshuchicholikar.com">portfolio</a> · <a href="https://opencodeintel.com">opencodeintel.com</a> · <a href="https://www.linkedin.com/in/devanshuchicholikar">linkedin</a> · <a href="mailto:chicholikar.d@northeastern.edu">email</a></samp></p>
+<p><samp><a href="https://www.devanshuchicholikar.com">portfolio</a> · <a href="https://github.com/OpenCodeIntel/opencodeintel">opencodeintel</a> · <a href="https://www.linkedin.com/in/devanshuchicholikar">linkedin</a> · <a href="mailto:chicholikar.d@northeastern.edu">email</a></samp></p>
 
 ### Selected work
 
@@ -26,7 +26,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 
 | Project | What it is | Links |
 |---|---|---|
-| **OpenCodeIntel** | Code-search platform for AI coding agents: vector search fused with BM25 keyword scoring, reranking (Voyage rerank-2 in the research eval, Cohere rerank-v3.5 in production), tree-sitter AST chunking, a 12-tool MCP server | [opencodeintel.com](https://opencodeintel.com) · [source](https://github.com/OpenCodeIntel/opencodeintel) |
+| **OpenCodeIntel** | Code-search platform for AI coding agents: vector search fused with BM25 keyword scoring, reranking (Voyage rerank-2 in the research eval, Cohere rerank-v3.5 in production), tree-sitter AST chunking, a 12-tool MCP server | [source](https://github.com/OpenCodeIntel/opencodeintel) |
 | **Overhear** | QA analyst for voice agents: code checks the call log (identity, bookings, tool calls), an LLM-as-a-judge checks what the agent said against the real slots, evaluated on a 39-call golden dataset | [source](https://github.com/DevanshuNEU/overhear) |
 | **CallBudget** | Active-sensing pharmacy search: a learned ranker picks which pharmacy a voice agent should call first, tested on a simulated pharmacist with real pharmacy data; an abstention layer on the stock extractor took false "in stock" answers from 10% to 0% | [walkthrough](https://www.loom.com/share/0231954a438c4b3ab011fd21f4f41bf2) · [source](https://github.com/DevanshuNEU/callbudget) |
 | **Saar** | Chrome extension that meters Claude.ai tokens and cost in real time, fully client-side | [getsaar.com](https://getsaar.com) · [source](https://github.com/OpenCodeIntel/lco) |
@@ -35,7 +35,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 
 ### OpenCodeIntel, up close
 
-<img src="./.github/assets/oci-demo.gif" alt="Demo: searching the Flask codebase on opencodeintel.com for 'handle an http exception with a registered error handler'. The top result is handle_http_exception at a 70 percent match, followed by errorhandler and handle_exception." width="100%">
+<img src="./.github/assets/oci-demo.gif" alt="Demo: searching the Flask codebase on OpenCodeIntel for 'handle an http exception with a registered error handler'. The top result is handle_http_exception at a 70 percent match, followed by errorhandler and handle_exception." width="100%">
 
 - **94% average Hit@1** across 14 open-source codebases on my 665-query research eval. In a separate ablation, adding a reranker raised average Hit@1 from 83.7% to 92.1%.
 - **p50 641ms** for a cold search on the public playground (vector search with keyword and code-graph boosts) and **242ms** for cached repeats, measured on production.
