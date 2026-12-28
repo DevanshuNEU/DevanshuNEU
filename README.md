@@ -54,7 +54,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 ### Latest
 
 <!-- AUTO:START -->
-**2026-12-25** · OpenCodeIntel · Stop saying the research repo has raw results
+**2026-12-27** · OpenCodeIntel · docs: remove links to the retired opencodeintel.com domain
 <!-- AUTO:END -->
 
 ### Experience
