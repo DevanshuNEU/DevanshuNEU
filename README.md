@@ -54,7 +54,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 ### Latest
 
 <!-- AUTO:START -->
-**2026-12-27** · OpenCodeIntel · docs: remove links to the retired opencodeintel.com domain
+**2026-12-29** · Overhear · RL experiment: honest booking agent trained on Goaly Looper (#180)
 <!-- AUTO:END -->
 
 ### Experience
