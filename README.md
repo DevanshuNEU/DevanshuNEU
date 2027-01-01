@@ -54,7 +54,7 @@ I'm a software engineer and AI engineer in Boston. I ship AI systems to producti
 ### Latest
 
 <!-- AUTO:START -->
-**2026-12-29** · Overhear · RL experiment: honest booking agent trained on Goaly Looper (#180)
+**2027-01-01** · Overhear · Claim reader study (Move 2): pre-registration, hard gold packet, arms, baseline...
 <!-- AUTO:END -->
 
 ### Experience
